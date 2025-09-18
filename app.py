@@ -25,7 +25,7 @@ model, idx_to_class = load_mask_model()
 
 
 if not os.path.exists(PROTOTXT_PATH) or not os.path.exists(WEIGHTS_PATH):
-    st.error("⚠️ Face detector files not found! Make sure deploy.prototxt and caffemodel are in the folder.")
+    st.error(" Face detector files not found! Make sure deploy.prototxt and caffemodel are in the folder.")
     st.stop()
 
 face_net = cv2.dnn.readNetFromCaffe(PROTOTXT_PATH, WEIGHTS_PATH)
